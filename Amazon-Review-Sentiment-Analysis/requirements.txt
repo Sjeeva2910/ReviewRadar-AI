@@ -1,0 +1,8 @@
+# Needed only if you run the project on your own computer.
+# Google Colab already has all of these installed.
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.3        # the saved model was trained with 1.6.1
+matplotlib>=3.5
+# To open the notebook locally (optional):
+notebook

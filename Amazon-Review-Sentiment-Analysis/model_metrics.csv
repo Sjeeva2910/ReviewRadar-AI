@@ -1,0 +1,6 @@
+Metric,Score
+Accuracy,0.8122
+Precision (Positive),0.7961
+Recall (Positive),0.8367
+F1-score (Positive),0.8159
+Macro F1-score,0.8121
